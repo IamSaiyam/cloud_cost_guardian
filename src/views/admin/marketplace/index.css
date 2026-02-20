@@ -1,0 +1,71 @@
+.react-calendar {
+  width: 100% !important;
+  height: 100% !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+/* each day tile */
+.react-calendar__tile {
+  height: 100px !important;
+  border-radius: 14px !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  transition: all 0.2s ease;
+  font-family: inherit !important;
+}
+
+/* make DATE number much bigger and bold */
+.react-calendar__tile abbr,
+.react-calendar__tile time {
+  font-size: 2rem !important;    /* 2x bigger */
+  font-weight: 900 !important;   /* extra bold */
+  line-height: 1.2;
+  color: inherit !important;
+  margin-bottom: 6px;
+}
+
+/* cost text */
+.cost-text {
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+}
+
+/* hover */
+.react-calendar__tile:hover {
+  background-color: rgba(66, 153, 225, 0.15);
+  transform: scale(1.03);
+}
+
+/* active/selected */
+.react-calendar__tile--active,
+.react-calendar__tile--hasActive {
+  background: rgba(66, 153, 225, 0.3) !important;
+  color: white !important;
+}
+
+.react-calendar__tile--active .cost-text,
+.react-calendar__tile--hasActive .cost-text {
+  color: rgba(255, 255, 255, 0.85) !important; /* lighter cost */
+}
+
+/* today's highlight */
+.react-calendar__tile--now {
+  background: rgba(128, 90, 213, 0.15) !important;
+  border-radius: 12px;
+}
+
+/* other months' dates */
+.react-calendar__month-view__days__day--neighboringMonth {
+  color: #999 !important;
+}
+
+/* top navigation */
+.react-calendar__navigation button {
+  color: #4a5568 !important;
+  font-weight: 600;
+  font-size: 1rem;
+}

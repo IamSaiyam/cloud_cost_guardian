@@ -1,0 +1,342 @@
+{
+  "anomalies": [
+    {
+      "id": "anom-sec-001",
+      "severity": "High",
+      "type": "Credentials Compromised",
+      "category": "Security",
+      "resource": "api-gateway-prod",
+      "service": "API Gateway",
+      "env": "prod",
+      "detected_at": "2026-02-10T08:14:00Z",
+      "confidence": 0.93,
+      "status": "Open",
+      "source": ["CloudTrail", "Auth Logs"],
+      "metrics": {
+        "unusual_ips": 17,
+        "failed_auths": 324
+      },
+      "genai_summary": "Multiple failed authentication attempts from new geolocations indicate leaked or abused API credentials.",
+      "recommendations": [
+        "Rotate API keys immediately",
+        "Revoke unused IAM credentials",
+        "Enable IP allow-listing",
+        "Add authentication rate limiting"
+      ],
+      "owner": {
+        "name": "AppSec Team",
+        "emails": ["appsec@teksystem.com", "oncall-appsec@teksystem.com"],
+        "slack": "#sec-app"
+      }
+    },
+    {
+      "id": "anom-perf-002",
+      "severity": "Medium",
+      "type": "Memory Leak Detected",
+      "category": "Performance",
+      "resource": "ml-worker-3",
+      "service": "Kubernetes",
+      "env": "prod",
+      "detected_at": "2026-02-11T02:45:00Z",
+      "confidence": 0.81,
+      "status": "Open",
+      "source": ["Prometheus", "Container Metrics"],
+      "metrics": {
+        "memory_growth_mb_per_hr": 820,
+        "restart_count": 3
+      },
+      "genai_summary": "Steady memory growth with repeated container restarts suggests a memory leak in the ML inference service.",
+      "recommendations": [
+        "Inspect heap usage and object retention",
+        "Add memory limits to pods",
+        "Restart affected workloads",
+        "Schedule profiling during peak usage"
+      ],
+      "owner": {
+        "name": "ML SRE",
+        "emails": ["ml-sre@teksystem.com", "ml-oncall@teksystem.com"],
+        "slack": "#ml-ops"
+      }
+    },
+    {
+      "id": "anom-sec-003",
+      "severity": "High",
+      "type": "Unusual Login Geography",
+      "category": "Security",
+      "resource": "admin-console",
+      "service": "IAM",
+      "env": "prod",
+      "detected_at": "2026-02-11T11:22:00Z",
+      "confidence": 0.89,
+      "status": "Open",
+      "source": ["IAM Logs", "GeoIP"],
+      "metrics": {
+        "countries": 4,
+        "time_window_minutes": 12
+      },
+      "genai_summary": "Administrative access detected from multiple countries within a short time window.",
+      "recommendations": [
+        "Force password reset",
+        "Enable MFA enforcement",
+        "Review recent admin actions",
+        "Restrict admin access by IP"
+      ],
+      "owner": {
+        "name": "Identity & Access Team",
+        "emails": ["identity@teksystem.com", "iam-oncall@teksystem.com"],
+        "slack": "#iam"
+      }
+    },
+    {
+      "id": "anom-abuse-004",
+      "severity": "High",
+      "type": "DDoS Traffic Pattern",
+      "category": "Attack",
+      "resource": "public-load-balancer",
+      "service": "Load Balancer",
+      "env": "prod",
+      "detected_at": "2026-02-12T06:10:00Z",
+      "confidence": 0.95,
+      "status": "Mitigating",
+      "source": ["VPC Flow Logs", "WAF"],
+      "metrics": {
+        "requests_per_second": 14500,
+        "unique_ips": 2200
+      },
+      "genai_summary": "Sudden surge in traffic with high IP cardinality matches a volumetric DDoS attack pattern.",
+      "recommendations": [
+        "Enable WAF rate limiting",
+        "Block offending IP ranges",
+        "Scale load balancer capacity",
+        "Enable DDoS protection service"
+      ],
+      "owner": {
+        "name": "Network / NOC",
+        "emails": ["noc@teksystem.com", "network-ops@teksystem.com"],
+        "slack": "#network-ops"
+      }
+    },
+    {
+      "id": "anom-cost-005",
+      "severity": "Medium",
+      "type": "Abnormal Egress Traffic",
+      "category": "Cost",
+      "resource": "data-export-service",
+      "service": "Compute",
+      "env": "prod",
+      "detected_at": "2026-02-12T19:40:00Z",
+      "confidence": 0.78,
+      "status": "Open",
+      "source": ["Billing Metrics", "Network Logs"],
+      "metrics": {
+        "egress_gb": 920,
+        "baseline_gb": 110
+      },
+      "genai_summary": "Outbound data transfer is significantly higher than baseline, increasing cloud costs.",
+      "recommendations": [
+        "Verify data export jobs",
+        "Restrict unnecessary outbound traffic",
+        "Enable compression",
+        "Review service consumers"
+      ],
+      "owner": {
+        "name": "FinOps",
+        "emails": ["finops@teksystem.com", "cost-ops@teksystem.com"],
+        "slack": "#finops"
+      }
+    },
+    {
+      "id": "anom-sec-006",
+      "severity": "High",
+      "type": "Privilege Escalation Attempt",
+      "category": "Security",
+      "resource": "ci-cd-runner",
+      "service": "IAM",
+      "env": "prod",
+      "detected_at": "2026-02-13T03:05:00Z",
+      "confidence": 0.91,
+      "status": "Open",
+      "source": ["CloudTrail"],
+      "metrics": {
+        "denied_actions": 42
+      },
+      "genai_summary": "Repeated attempts to assume higher-privileged roles detected from CI/CD runner.",
+      "recommendations": [
+        "Audit IAM role policies",
+        "Restrict role assumptions",
+        "Rotate CI credentials",
+        "Review pipeline scripts"
+      ],
+      "owner": {
+        "name": "CI/CD & Developer Tools",
+        "emails": ["ci-admins@teksystem.com", "devtools@teksystem.com"],
+        "slack": "#ci-cd"
+      }
+    },
+    {
+      "id": "anom-perf-007",
+      "severity": "Low",
+      "type": "CPU Throttling",
+      "category": "Performance",
+      "resource": "batch-job-worker",
+      "service": "Compute",
+      "env": "dev",
+      "detected_at": "2026-02-13T17:20:00Z",
+      "confidence": 0.64,
+      "status": "Open",
+      "source": ["Node Metrics"],
+      "metrics": {
+        "cpu_throttle_percent": 38
+      },
+      "genai_summary": "CPU limits are frequently hit, slowing down batch processing jobs.",
+      "recommendations": [
+        "Increase CPU limits",
+        "Optimize job scheduling",
+        "Move workloads to off-peak hours"
+      ],
+      "owner": {
+        "name": "Platform / Batch Team",
+        "emails": ["platform@teksystem.com", "batch@teksystem.com"],
+        "slack": "#platform"
+      }
+    },
+    {
+      "id": "anom-sec-008",
+      "severity": "Medium",
+      "type": "Over-Permissioned IAM Role",
+      "category": "Security",
+      "resource": "reporting-service-role",
+      "service": "IAM",
+      "env": "prod",
+      "detected_at": "2026-02-14T09:00:00Z",
+      "confidence": 0.83,
+      "status": "Open",
+      "source": ["IAM Analyzer"],
+      "metrics": {
+        "unused_permissions": 27
+      },
+      "genai_summary": "IAM role has excessive permissions not used in the last 90 days.",
+      "recommendations": [
+        "Apply least-privilege policy",
+        "Remove unused permissions",
+        "Enable continuous IAM analysis"
+      ],
+      "owner": {
+        "name": "Identity & Access Team",
+        "emails": ["identity@teksystem.com", "iam-admins@teksystem.com"],
+        "slack": "#iam"
+      }
+    },
+    {
+      "id": "anom-abuse-009",
+      "severity": "High",
+      "type": "Crypto Mining Behavior",
+      "category": "Attack",
+      "resource": "gpu-node-2",
+      "service": "Compute",
+      "env": "prod",
+      "detected_at": "2026-02-14T22:30:00Z",
+      "confidence": 0.96,
+      "status": "Open",
+      "source": ["Process Metrics", "Network Logs"],
+      "metrics": {
+        "gpu_utilization": 98,
+        "unknown_processes": 4
+      },
+      "genai_summary": "Sustained GPU usage with unidentified processes suggests unauthorized crypto-mining.",
+      "recommendations": [
+        "Isolate the instance",
+        "Terminate malicious processes",
+        "Rotate credentials",
+        "Harden access controls"
+      ],
+      "owner": {
+        "name": "Security Incident Response",
+        "emails": ["sec-ops@teksystem.com", "cloudops@teksystem.com"],
+        "slack": "#sec-ops"
+      }
+    },
+    {
+      "id": "anom-rel-010",
+      "severity": "Medium",
+      "type": "Disk I/O Saturation",
+      "category": "Reliability",
+      "resource": "orders-db",
+      "service": "Database",
+      "env": "prod",
+      "detected_at": "2026-02-15T05:55:00Z",
+      "confidence": 0.79,
+      "status": "Open",
+      "source": ["DB Metrics"],
+      "metrics": {
+        "io_wait_percent": 46
+      },
+      "genai_summary": "High disk I/O wait times may cause latency in order processing.",
+      "recommendations": [
+        "Upgrade storage tier",
+        "Add read replicas",
+        "Optimize queries"
+      ],
+      "owner": {
+        "name": "Database Team",
+        "emails": ["db-team@teksystem.com", "dba-oncall@teksystem.com"],
+        "slack": "#db-ops"
+      }
+    },
+    {
+      "id": "anom-sec-011",
+      "severity": "Medium",
+      "type": "Port Scanning Detected",
+      "category": "Attack",
+      "resource": "bastion-host",
+      "service": "Compute",
+      "env": "prod",
+      "detected_at": "2026-02-15T18:10:00Z",
+      "confidence": 0.86,
+      "status": "Open",
+      "source": ["VPC Flow Logs"],
+      "metrics": {
+        "ports_scanned": 120
+      },
+      "genai_summary": "Sequential port scanning activity detected from external IPs.",
+      "recommendations": [
+        "Block scanning IPs",
+        "Restrict inbound rules",
+        "Enable IDS alerts"
+      ],
+      "owner": {
+        "name": "Network Security",
+        "emails": ["network-security@teksystem.com", "noc@teksystem.com"],
+        "slack": "#sec-network"
+      }
+    },
+    {
+      "id": "anom-cost-012",
+      "severity": "Low",
+      "type": "Idle Resource Detected",
+      "category": "Cost",
+      "resource": "unused-cache-node",
+      "service": "Cache",
+      "env": "dev",
+      "detected_at": "2026-02-16T07:00:00Z",
+      "confidence": 0.72,
+      "status": "Open",
+      "source": ["Utilization Metrics"],
+      "metrics": {
+        "cpu_avg": 2,
+        "mem_avg": 4
+      },
+      "genai_summary": "Resource has been mostly idle for the last 14 days, incurring unnecessary cost.",
+      "recommendations": [
+        "Terminate the resource",
+        "Schedule auto-shutdown",
+        "Move to on-demand provisioning"
+      ],
+      "owner": {
+        "name": "DevOps / CostOps",
+        "emails": ["devops@teksystem.com", "finops@teksystem.com"],
+        "slack": "#devops"
+      }
+    }
+  ]
+}

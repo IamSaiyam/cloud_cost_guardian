@@ -1,0 +1,1066 @@
+{
+  "kpis": {
+    "current_month_spend": 581393.72,
+    "forecast_next_month": 568748.66,
+    "projected_savings": 22279.68,
+    "utilization_efficiency": 82,
+    "actions_identified": 55,
+    "active_resources": 58,
+    "critical_security_alerts": 4
+  },
+  "timeseries": [
+    {
+      "date": "2026-01-01",
+      "actual_cost": 19351.46,
+      "optimized_cost": 16336.45
+    },
+    {
+      "date": "2026-01-02",
+      "actual_cost": 20265.17,
+      "optimized_cost": 17798.2
+    },
+    {
+      "date": "2026-01-03",
+      "actual_cost": 14268.99,
+      "optimized_cost": 11039.36
+    },
+    {
+      "date": "2026-01-04",
+      "actual_cost": 13370.48,
+      "optimized_cost": 10211.9
+    },
+    {
+      "date": "2026-01-05",
+      "actual_cost": 18784.46,
+      "optimized_cost": 16875.49
+    },
+    {
+      "date": "2026-01-06",
+      "actual_cost": 20473.85,
+      "optimized_cost": 17630.65
+    },
+    {
+      "date": "2026-01-07",
+      "actual_cost": 20521.07,
+      "optimized_cost": 20421.83,
+      "anomaly": true,
+      "anomaly_type": "underutilized",
+      "anomaly_score": 0.72
+    },
+    {
+      "date": "2026-01-08",
+      "actual_cost": 20491.96,
+      "optimized_cost": 14704.36
+    },
+    {
+      "date": "2026-01-09",
+      "actual_cost": 20020.93,
+      "optimized_cost": 15255.75
+    },
+    {
+      "date": "2026-01-10",
+      "actual_cost": 15957.91,
+      "optimized_cost": 12058.79
+    },
+    {
+      "date": "2026-01-11",
+      "actual_cost": 15048.17,
+      "optimized_cost": 12454.66
+    },
+    {
+      "date": "2026-01-12",
+      "actual_cost": 18048.23,
+      "optimized_cost": 17797.38
+    },
+    {
+      "date": "2026-01-13",
+      "actual_cost": 19681.18,
+      "optimized_cost": 16682.23
+    },
+    {
+      "date": "2026-01-14",
+      "actual_cost": 19257.49,
+      "optimized_cost": 14399.16
+    },
+    {
+      "date": "2026-01-15",
+      "actual_cost": 27802.46,
+      "optimized_cost": 18144.42
+    },
+    {
+      "date": "2026-01-16",
+      "actual_cost": 19884.95,
+      "optimized_cost": 13706.44
+    },
+    {
+      "date": "2026-01-17",
+      "actual_cost": 15424.25,
+      "optimized_cost": 15180.97
+    },
+    {
+      "date": "2026-01-18",
+      "actual_cost": 14033.88,
+      "optimized_cost": 9555.78
+    },
+    {
+      "date": "2026-01-19",
+      "actual_cost": 19105.07,
+      "optimized_cost": 12826.44
+    },
+    {
+      "date": "2026-01-20",
+      "actual_cost": 19103.78,
+      "optimized_cost": 14512.34
+    },
+    {
+      "date": "2026-01-21",
+      "actual_cost": 18893.99,
+      "optimized_cost": 15118.02,
+      "anomaly": true,
+      "anomaly_type": "cost_spike",
+      "anomaly_score": 0.92
+    },
+    {
+      "date": "2026-01-22",
+      "actual_cost": 19189.7,
+      "optimized_cost": 16834.6
+    },
+    {
+      "date": "2026-01-23",
+      "actual_cost": 17836.86,
+      "optimized_cost": 12521.12
+    },
+    {
+      "date": "2026-01-24",
+      "actual_cost": 14303.36,
+      "optimized_cost": 9311.05
+    },
+    {
+      "date": "2026-01-25",
+      "actual_cost": 15499.69,
+      "optimized_cost": 13905.23
+    },
+    {
+      "date": "2026-01-26",
+      "actual_cost": 30145.91,
+      "optimized_cost": 22300.73
+    },
+    {
+      "date": "2026-01-27",
+      "actual_cost": 18335.96,
+      "optimized_cost": 12130.08
+    },
+    {
+      "date": "2026-01-28",
+      "actual_cost": 20228.19,
+      "optimized_cost": 17301.92,
+      "anomaly": true,
+      "anomaly_type": "cost_spike",
+      "anomaly_score": 0.85
+    },
+    {
+      "date": "2026-01-29",
+      "actual_cost": 20934.61,
+      "optimized_cost": 15497.11
+    },
+    {
+      "date": "2026-01-30",
+      "actual_cost": 19397.06,
+      "optimized_cost": 14841.76
+    },
+    {
+      "date": "2026-01-31",
+      "actual_cost": 15732.65,
+      "optimized_cost": 15477.65
+    },
+    {
+      "date": "2026-02-01",
+      "actual_cost": 14081.69,
+      "optimized_cost": 9745.7
+    },
+    {
+      "date": "2026-02-02",
+      "actual_cost": 18488.21,
+      "optimized_cost": 12262.54
+    },
+    {
+      "date": "2026-02-03",
+      "actual_cost": 18317.25,
+      "optimized_cost": 17620.65,
+      "anomaly": true,
+      "anomaly_type": "underutilized",
+      "anomaly_score": 0.68
+    },
+    {
+      "date": "2026-02-04",
+      "actual_cost": 19796.14,
+      "optimized_cost": 15095.53
+    },
+    {
+      "date": "2026-02-05",
+      "actual_cost": 19188.09,
+      "optimized_cost": 16253.28
+    },
+    {
+      "date": "2026-02-06",
+      "actual_cost": 19786.03,
+      "optimized_cost": 16265.52
+    },
+    {
+      "date": "2026-02-07",
+      "actual_cost": 24236.93,
+      "optimized_cost": 21080.04
+    },
+    {
+      "date": "2026-02-08",
+      "actual_cost": 19957.78,
+      "optimized_cost": 16863.24
+    },
+    {
+      "date": "2026-02-09",
+      "actual_cost": 26922.37,
+      "optimized_cost": 18444.28
+    },
+    {
+      "date": "2026-02-10",
+      "actual_cost": 25216.57,
+      "optimized_cost": 21860.8,
+      "anomaly": true,
+      "anomaly_type": "cost_spike",
+      "anomaly_score": 0.88
+    },
+    {
+      "date": "2026-02-11",
+      "actual_cost": 30272.68,
+      "optimized_cost": 21134.13
+    },
+    {
+      "date": "2026-02-12",
+      "actual_cost": 24637.77,
+      "optimized_cost": 19297.38
+    },
+    {
+      "date": "2026-02-13",
+      "actual_cost": 30577.05,
+      "optimized_cost": 29961.5
+    },
+    {
+      "date": "2026-02-14",
+      "actual_cost": 22316.2,
+      "optimized_cost": 17581.74
+    },
+    {
+      "date": "2026-02-15",
+      "actual_cost": 14517.63,
+      "optimized_cost": 9714.96
+    },
+    {
+      "date": "2026-02-16",
+      "actual_cost": 19657.8,
+      "optimized_cost": 17443.41
+    },
+    {
+      "date": "2026-02-17",
+      "actual_cost": 21134.09,
+      "optimized_cost": 14126.2
+    },
+    {
+      "date": "2026-02-18",
+      "actual_cost": 20057.79,
+      "optimized_cost": 16980.19
+    },
+    {
+      "date": "2026-02-19",
+      "actual_cost": 18741.44,
+      "optimized_cost": 12250.77
+    },
+    {
+      "date": "2026-02-20",
+      "actual_cost": 19100.12,
+      "optimized_cost": 15170.23
+    },
+    {
+      "date": "2026-02-21",
+      "actual_cost": 16680.18,
+      "optimized_cost": 12016.37
+    },
+    {
+      "date": "2026-02-22",
+      "actual_cost": 13814.66,
+      "optimized_cost": 10432.9
+    },
+    {
+      "date": "2026-02-23",
+      "actual_cost": 19811.9,
+      "optimized_cost": 19233.22
+    },
+    {
+      "date": "2026-02-24",
+      "actual_cost": 19810.42,
+      "optimized_cost": 13071.02
+    },
+    {
+      "date": "2026-02-25",
+      "actual_cost": 18002.13,
+      "optimized_cost": 13163.1,
+      "anomaly": true,
+      "anomaly_type": "cost_spike",
+      "anomaly_score": 0.9
+    },
+    {
+      "date": "2026-02-26",
+      "actual_cost": 18354.94,
+      "optimized_cost": 15389.63
+    },
+    {
+      "date": "2026-02-27",
+      "actual_cost": 19824.58,
+      "optimized_cost": 14949.36
+    },
+    {
+      "date": "2026-02-28",
+      "actual_cost": 15446.22,
+      "optimized_cost": 11135.98
+    }
+  ],
+  "calendar_events": [
+    {
+      "date": "2026-01-01",
+      "type": "optimization",
+      "amount": 3015.01,
+      "severity": "medium",
+      "details": "Optimization applied (historical)",
+      "applied": true,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-02",
+      "type": "optimization",
+      "amount": 2466.97,
+      "severity": "medium",
+      "details": "Optimization applied (historical)",
+      "applied": true,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-03",
+      "type": "spike",
+      "amount": 3229.63,
+      "severity": "high",
+      "details": "Opportunity missed \u2014 extra spend",
+      "applied": false,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-04",
+      "type": "optimization",
+      "amount": 3158.58,
+      "severity": "medium",
+      "details": "Optimization applied (historical)",
+      "applied": true,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-05",
+      "type": "optimization",
+      "amount": 1908.97,
+      "severity": "low",
+      "details": "Small optimization applied historically",
+      "applied": true,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-06",
+      "type": "spike",
+      "amount": 2843.2,
+      "severity": "high",
+      "details": "Opportunity missed \u2014 extra spend",
+      "applied": false,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-07",
+      "type": "optimization",
+      "amount": 99.24,
+      "severity": "medium",
+      "details": "Underutilized resources detected \u2014 rightsizing applied",
+      "applied": true,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-08",
+      "type": "optimization",
+      "amount": 5787.6,
+      "severity": "medium",
+      "details": "Optimization applied (historical)",
+      "applied": true,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-09",
+      "type": "spike",
+      "amount": 4765.18,
+      "severity": "high",
+      "details": "Opportunity missed \u2014 extra spend",
+      "applied": false,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-10",
+      "type": "spike",
+      "amount": 3899.12,
+      "severity": "high",
+      "details": "Opportunity missed \u2014 extra spend",
+      "applied": false,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-11",
+      "type": "optimization",
+      "amount": 2593.51,
+      "severity": "medium",
+      "details": "Optimization applied (historical)",
+      "applied": true,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-12",
+      "type": "optimization",
+      "amount": 250.85,
+      "severity": "low",
+      "details": "Small optimization applied historically",
+      "applied": true,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-13",
+      "type": "optimization",
+      "amount": 2998.95,
+      "severity": "medium",
+      "details": "Optimization applied (historical)",
+      "applied": true,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-14",
+      "type": "spike",
+      "amount": 4858.33,
+      "severity": "high",
+      "details": "Opportunity missed \u2014 extra spend",
+      "applied": false,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-15",
+      "type": "spike",
+      "amount": 27802.46,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": false
+    },
+    {
+      "date": "2026-01-16",
+      "type": "spike",
+      "amount": 6178.51,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-18",
+      "type": "spike",
+      "amount": 4478.1,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-19",
+      "type": "spike",
+      "amount": 6278.63,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-20",
+      "type": "spike",
+      "amount": 4591.44,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-21",
+      "type": "spike",
+      "amount": 18893.99,
+      "severity": "high",
+      "details": "Operational spike flagged by anomaly detection",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-22",
+      "type": "spike",
+      "amount": 2355.1,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-23",
+      "type": "spike",
+      "amount": 5315.74,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-24",
+      "type": "spike",
+      "amount": 4992.31,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-26",
+      "type": "spike",
+      "amount": 30145.91,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-27",
+      "type": "spike",
+      "amount": 6205.88,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-28",
+      "type": "spike",
+      "amount": 20228.19,
+      "severity": "high",
+      "details": "Operational spike flagged by anomaly detection",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-29",
+      "type": "spike",
+      "amount": 5437.5,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-01-30",
+      "type": "spike",
+      "amount": 4555.3,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-01",
+      "type": "spike",
+      "amount": 4335.99,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-02",
+      "type": "spike",
+      "amount": 6225.67,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-03",
+      "type": "spike",
+      "amount": 696.6,
+      "severity": "medium",
+      "details": "Upcoming underutilization opportunity",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-04",
+      "type": "spike",
+      "amount": 4700.61,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-05",
+      "type": "spike",
+      "amount": 2934.81,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-06",
+      "type": "spike",
+      "amount": 3520.51,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-07",
+      "type": "spike",
+      "amount": 24236.93,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-08",
+      "type": "spike",
+      "amount": 19957.78,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-09",
+      "type": "spike",
+      "amount": 26922.37,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-10",
+      "type": "spike",
+      "amount": 25216.57,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-11",
+      "type": "spike",
+      "amount": 30272.68,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-12",
+      "type": "spike",
+      "amount": 24637.77,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-13",
+      "type": "spike",
+      "amount": 30577.05,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-14",
+      "type": "spike",
+      "amount": 22316.2,
+      "severity": "high",
+      "details": "Sales / marketing campaign traffic spike",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-15",
+      "type": "spike",
+      "amount": 4802.67,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-16",
+      "type": "spike",
+      "amount": 2214.39,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-17",
+      "type": "spike",
+      "amount": 7007.89,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-18",
+      "type": "spike",
+      "amount": 3077.6,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-19",
+      "type": "spike",
+      "amount": 6490.67,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-20",
+      "type": "spike",
+      "amount": 3929.89,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-21",
+      "type": "spike",
+      "amount": 4663.81,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-22",
+      "type": "spike",
+      "amount": 3381.76,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-24",
+      "type": "spike",
+      "amount": 6739.4,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-25",
+      "type": "spike",
+      "amount": 18002.13,
+      "severity": "high",
+      "details": "Operational spike flagged by anomaly detection",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-26",
+      "type": "spike",
+      "amount": 2965.31,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-27",
+      "type": "spike",
+      "amount": 4875.22,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    },
+    {
+      "date": "2026-02-28",
+      "type": "spike",
+      "amount": 4310.24,
+      "severity": "high",
+      "details": "Upcoming optimization opportunity / potential extra cost",
+      "applied": false,
+      "upcoming": true
+    }
+  ],
+  "clusters": [
+    {
+      "id": "compute-cluster-east-1",
+      "env": "prod",
+      "current_config": "n2-standard-16 (64 GB RAM)",
+      "suggested_config": "n2-standard-8 (32 GB RAM)",
+      "monthly_cost": 21475,
+      "potential_savings": 21475,
+      "cpu_avg": 12.5,
+      "mem_avg": 68,
+      "anomaly_score": 0.87,
+      "anomaly_tags": ["underutilized"],
+      "owner": {
+        "name": "Alicia Perez",
+        "email": "alicia.perez@example.com",
+        "team": "Platform Engineering"
+      },
+      "status": "Pending",
+      "activity": [
+        {
+          "ts": "2026-01-20T10:23:00Z",
+          "actor": "system",
+          "action": "Flagged",
+          "note": "Underutilization detected"
+        },
+        {
+          "ts": "2026-01-21T12:03:00Z",
+          "actor": "user",
+          "action": "Notify",
+          "note": "Slack sent to owner"
+        }
+      ]
+    },
+
+    {
+      "id": "orders-api-cluster",
+      "env": "prod",
+      "current_config": "e2-standard-8 (32 GB RAM)",
+      "suggested_config": "e2-standard-4 (16 GB RAM)",
+      "monthly_cost": 9850,
+      "potential_savings": 4120,
+      "cpu_avg": 18,
+      "mem_avg": 41,
+      "anomaly_score": 0.79,
+      "anomaly_tags": ["idle-resources"],
+      "owner": {
+        "name": "Rahul Mehta",
+        "email": "rahul.mehta@example.com",
+        "team": "Backend Services"
+      },
+      "status": "Pending",
+      "activity": [
+        {
+          "ts": "2026-01-22T08:15:00Z",
+          "actor": "system",
+          "action": "Flagged",
+          "note": "Low CPU utilization across peak hours"
+        }
+      ]
+    },
+
+    {
+      "id": "analytics-batch-cluster",
+      "env": "staging",
+      "current_config": "n2-highmem-16 (128 GB RAM)",
+      "suggested_config": "n2-highmem-8 (64 GB RAM)",
+      "monthly_cost": 14320,
+      "potential_savings": 7160,
+      "cpu_avg": 22,
+      "mem_avg": 44,
+      "anomaly_score": 0.81,
+      "anomaly_tags": ["overprovisioned"],
+      "owner": {
+        "name": "Alicia Perez",
+        "email": "alicia.perez@example.com",
+        "team": "Platform Engineering"
+      },
+      "status": "Slack Sent",
+      "activity": [
+        {
+          "ts": "2026-01-18T11:40:00Z",
+          "actor": "system",
+          "action": "Flagged",
+          "note": "Memory over-allocation detected"
+        },
+        {
+          "ts": "2026-01-19T09:30:00Z",
+          "actor": "user",
+          "action": "Notify",
+          "note": "Slack notification sent"
+        }
+      ]
+    },
+
+    {
+      "id": "ml-training-cluster",
+      "env": "dev",
+      "current_config": "a2-highgpu-4g (48 GB VRAM)",
+      "suggested_config": "a2-highgpu-2g (24 GB VRAM)",
+      "monthly_cost": 130,
+      "potential_savings": 130,
+      "cpu_avg": 65,
+      "mem_avg": 82,
+      "anomaly_score": 0.12,
+      "anomaly_tags": [],
+      "owner": {
+        "name": "DevOps Team",
+        "email": "devops@example.com",
+        "team": "DevOps"
+      },
+      "status": "Resolved",
+      "activity": [
+        {
+          "ts": "2026-01-12T14:05:00Z",
+          "actor": "system",
+          "action": "Flagged",
+          "note": "Short-lived GPU workload completed"
+        },
+        {
+          "ts": "2026-01-13T10:22:00Z",
+          "actor": "user",
+          "action": "Applied",
+          "note": "Cluster downsized after training completion"
+        }
+      ]
+    },
+
+    {
+      "id": "payment-gateway-cluster",
+      "env": "prod",
+      "current_config": "c2-standard-16 (64 GB RAM)",
+      "suggested_config": "c2-standard-8 (32 GB RAM)",
+      "monthly_cost": 18740,
+      "potential_savings": 8420,
+      "cpu_avg": 28,
+      "mem_avg": 52,
+      "anomaly_score": 0.76,
+      "anomaly_tags": ["non-peak-idle"],
+      "owner": {
+        "name": "Sonia Kapoor",
+        "email": "sonia.kapoor@example.com",
+        "team": "Payments"
+      },
+      "status": "Pending",
+      "activity": [
+        {
+          "ts": "2026-01-24T06:50:00Z",
+          "actor": "system",
+          "action": "Flagged",
+          "note": "Low utilization during non-business hours"
+        }
+      ]
+    },
+
+    {
+      "id": "reporting-service-cluster",
+      "env": "prod",
+      "current_config": "e2-standard-4 (16 GB RAM)",
+      "suggested_config": "e2-standard-2 (8 GB RAM)",
+      "monthly_cost": 4620,
+      "potential_savings": 2310,
+      "cpu_avg": 14,
+      "mem_avg": 39,
+      "anomaly_score": 0.83,
+      "anomaly_tags": ["underutilized", "steady-load"],
+      "owner": {
+        "name": "Rahul Mehta",
+        "email": "rahul.mehta@example.com",
+        "team": "Backend Services"
+      },
+      "status": "Slack Sent",
+      "activity": [
+        {
+          "ts": "2026-01-23T15:10:00Z",
+          "actor": "system",
+          "action": "Flagged",
+          "note": "Consistently low utilization over 30 days"
+        },
+        {
+          "ts": "2026-01-24T10:40:00Z",
+          "actor": "user",
+          "action": "Notify",
+          "note": "Slack sent to backend team"
+        }
+      ]
+    }
+  ],
+  "anomalies": [
+    {
+      "id": "anom-20260107",
+      "resource_id": "compute-cluster-east-1",
+      "metric": "cpu_avg",
+      "value": 20521.07,
+      "score": 0.72,
+      "type": "underutilized",
+      "detected_at": "2026-01-07T09:00:00Z"
+    },
+    {
+      "id": "anom-20260121",
+      "resource_id": null,
+      "metric": "cost",
+      "value": 18893.99,
+      "score": 0.92,
+      "type": "cost_spike",
+      "detected_at": "2026-01-21T09:00:00Z"
+    },
+    {
+      "id": "anom-20260128",
+      "resource_id": null,
+      "metric": "cost",
+      "value": 20228.19,
+      "score": 0.85,
+      "type": "cost_spike",
+      "detected_at": "2026-01-28T09:00:00Z"
+    },
+    {
+      "id": "anom-20260203",
+      "resource_id": "compute-cluster-east-1",
+      "metric": "cpu_avg",
+      "value": 18317.25,
+      "score": 0.68,
+      "type": "underutilized",
+      "detected_at": "2026-02-03T09:00:00Z"
+    },
+    {
+      "id": "anom-20260210",
+      "resource_id": null,
+      "metric": "cost",
+      "value": 25216.57,
+      "score": 0.88,
+      "type": "cost_spike",
+      "detected_at": "2026-02-10T09:00:00Z"
+    },
+    {
+      "id": "anom-20260225",
+      "resource_id": null,
+      "metric": "cost",
+      "value": 18002.13,
+      "score": 0.9,
+      "type": "cost_spike",
+      "detected_at": "2026-02-25T09:00:00Z"
+    }
+  ]
+}
